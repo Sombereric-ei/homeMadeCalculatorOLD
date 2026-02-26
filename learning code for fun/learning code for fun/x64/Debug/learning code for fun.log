@@ -1,0 +1,4 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (learning code for fun.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Main_function.cpp
+C:\Users\ericm\source\repos\learning code for fun\learning code for fun\Main_function.cpp(216,15): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  learning code for fun.vcxproj -> C:\Users\ericm\source\repos\learning code for fun\x64\Debug\Home made Calculator.exe
